@@ -1,0 +1,14 @@
+<%- include('partials/header', { pageTitle })%>
+
+  <main>
+    <h1><%= pageTitle %></h1>
+    <div>
+        <h1>Welcome Back <%= username %></h1>
+
+        <div>
+          <a href="/logout">Log Out?</a>
+        </div>
+    </div>
+  </main>
+
+<%- include('partials/footer')%>
